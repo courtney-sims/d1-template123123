@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-04-01",
+  "main": "src/index.ts",
+  "name": "d1-template123123",
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "38351416-5d68-4ee7-ac7a-8e167fa89045",
+      "database_name": "openauth-template"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
